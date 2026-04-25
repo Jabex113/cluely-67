@@ -1,0 +1,1 @@
+import"./chunk-XZSTWKYB-rrU77rl6.js";import{n as e}from"./chunk-EGIJ26TM-D0q7LaRE.js";export{e as createInfoServices};

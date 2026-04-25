@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+
+# Dependencies
+node_modules/
+src/extracted/app/node_modules/
+src/app.asar.unpacked/
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+.tmp/
+tmp/
+
+*.app/
+*.asar
+src/app.asar
+src/extracted/app/release-builds/
+src/extracted/app/build_test/
+src/extracted/app/cluely-darwin-arm64/

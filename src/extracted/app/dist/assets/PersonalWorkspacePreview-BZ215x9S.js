@@ -1,0 +1,2 @@
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._posthogChunkIds=e._posthogChunkIds||{},e._posthogChunkIds[n]="019d99df-143b-71a1-9878-2772c1952674")}catch(e){}}();import{n as e}from"./emotion-react-jsx-runtime.browser.esm-mc3jWDhr.js";import{t}from"./UserPreview-DvcfzMRu.js";var n=n=>e(t,{elementId:`personalWorkspace`,rounded:!1,...n});export{n as t};
+//# chunkId=019d99df-143b-71a1-9878-2772c1952674

@@ -1,0 +1,2 @@
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._posthogChunkIds=e._posthogChunkIds||{},e._posthogChunkIds[n]="019d99df-1475-7732-80c6-7edfa10b6d40")}catch(e){}}();function e(){return null}export{e as component};
+//# chunkId=019d99df-1475-7732-80c6-7edfa10b6d40

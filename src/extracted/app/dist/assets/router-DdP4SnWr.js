@@ -1,0 +1,1 @@
+import{n as e}from"./VirtualRouter-BDAIIxmA.js";export{e as VirtualRouter};
