@@ -17194,7 +17194,8 @@ var Ib;
 		createTranscriber(e) {
 			let t = new E({
 				token: e,
-				speechModel: this.speechModel,
+				speechModel: "universal-streaming-multilingual",
+				languageDetection: !0,
 				sampleRate: u
 			});
 			return t.on("turn", (e) => {
